@@ -1,4 +1,7 @@
 using System;
+using System.Threading;
+using Mindfulness;
+
 
 // Creativity / Exceeding Requirements Note:
 // Added clean input handling and structured activity classes with shared base behavior.
@@ -49,29 +52,5 @@ class Program
 
             
         }
-    }
-}
-
-class BreathingActivity
-{
-    public void Run()
-    {
-        Console.WriteLine("Breathing Activity");
-    }
-}
-
-class ReflectionActivity
-{
-    public void Run()
-    {
-        Console.WriteLine("Reflection Activity");
-    }
-}
-
-class ListingActivity
-{
-    public void Run()
-    {
-        Console.WriteLine("Listing Activity");
     }
 }
